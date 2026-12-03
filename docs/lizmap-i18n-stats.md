@@ -10,42 +10,42 @@ It is generated automatically by transifex_stats.py in the scripts folder.
 These statistics are about the Lizmap Web Client application **only**, for the **two current
 maintained branches** and the **next** major version combined.
 
-*Statistics updated: 2026-11-02*
+*Statistics updated: 2026-12-03*
 
 | Number of strings | Number of target languages | Overall Translation ratio |
 |:-:|:-:|:-:|
-4439|33|43.63
+4725|33|41.05
 
 | Language | Translation ratio (%) |
 |:-:|:-:|
-French 🇫🇷 |[=100.0% "100.0"]|
-Portuguese 🇵🇹 |[=100.0% "100.0"]|
-Romanian 🇷🇴 |[=100.0% "100.0"]|
-Swedish  |[=99.57% "99.57"]|
-Italian 🇮🇹 |[=99.23% "99.23"]|
-Czech 🇨🇿 |[=95.95% "95.95"]|
-Polish (Poland) 🇵🇱 |[=79.73% "79.73"]|
-Dutch 🇳🇱 |[=71.91% "71.91"]|
-German 🇩🇪 |[=67.92% "67.92"]|
-Japanese 🇯🇵 |[=66.97% "66.97"]|
-Ukrainian (Ukraine) 🇺🇦 |[=60.96% "60.96"]|
-Russian 🇷🇺 |[=59.43% "59.43"]|
-Galician  |[=53.98% "53.98"]|
-Slovak 🇸🇰 |[=51.72% "51.72"]|
-Spanish 🇪🇸 |[=47.6% "47.6"]|
-Portuguese (Brazil) 🇧🇷 |[=46.59% "46.59"]|
-Finnish 🇫🇮 |[=46.47% "46.47"]|
-Slovenian 🇸🇮 |[=42.31% "42.31"]|
-Hungarian (Hungary) 🇭🇺 |[=40.37% "40.37"]|
-Basque  |[=27.42% "27.42"]|
-Greek 🇬🇷 |[=21.83% "21.83"]|
-Bulgarian 🇧🇬 |[=19.31% "19.31"]|
-Latvian  |[=15.79% "15.79"]|
-Norwegian 🇳🇴 |[=13.9% "13.9"]|
-Spanish (Argentina) 🇦🇷 |[=4.37% "4.37"]|
-Indonesian 🇮🇩 |[=3.58% "3.58"]|
-Catalan  |[=1.96% "1.96"]|
-Serbian (Cyrillic) 🇷🇸 |[=1.04% "1.04"]|
+Italian 🇮🇹 |[=97.16% "97.16"]|
+Portuguese 🇵🇹 |[=97.16% "97.16"]|
+French 🇫🇷 |[=95.32% "95.32"]|
+Romanian 🇷🇴 |[=94.65% "94.65"]|
+Swedish  |[=92.23% "92.23"]|
+Czech 🇨🇿 |[=89.04% "89.04"]|
+Polish (Poland) 🇵🇱 |[=73.95% "73.95"]|
+Dutch 🇳🇱 |[=66.92% "66.92"]|
+German 🇩🇪 |[=62.77% "62.77"]|
+Japanese 🇯🇵 |[=62.1% "62.1"]|
+Ukrainian (Ukraine) 🇺🇦 |[=56.93% "56.93"]|
+Russian 🇷🇺 |[=55.51% "55.51"]|
+Galician  |[=50.46% "50.46"]|
+Slovak 🇸🇰 |[=48.4% "48.4"]|
+Spanish 🇪🇸 |[=44.51% "44.51"]|
+Portuguese (Brazil) 🇧🇷 |[=43.64% "43.64"]|
+Finnish 🇫🇮 |[=43.6% "43.6"]|
+Slovenian 🇸🇮 |[=39.3% "39.3"]|
+Hungarian (Hungary) 🇭🇺 |[=37.93% "37.93"]|
+Basque  |[=25.86% "25.86"]|
+Greek 🇬🇷 |[=20.68% "20.68"]|
+Bulgarian 🇧🇬 |[=18.16% "18.16"]|
+Latvian  |[=14.84% "14.84"]|
+Norwegian 🇳🇴 |[=13.16% "13.16"]|
+Spanish (Argentina) 🇦🇷 |[=4.13% "4.13"]|
+Indonesian 🇮🇩 |[=3.37% "3.37"]|
+Catalan  |[=1.84% "1.84"]|
+Serbian (Cyrillic) 🇷🇸 |[=0.97% "0.97"]|
 Arabic  |[=0.0% "0.0"]|
 Spanish (El Salvador)  |[=0.0% "0.0"]|
 Filipino  |[=0.0% "0.0"]|
