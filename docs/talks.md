@@ -7,6 +7,8 @@ hide:
 
 ## Lizmap
 
+* [Une visionneuse Panoramax dans Lizmap Web Client 3.10 🇫🇷](https://docs.3liz.org/presentations/2026-12-lizmap-panoramax.html)
+  | [PDF](https://docs.3liz.org/presentations/pdf/2026-12-lizmap-panoramax.pdf)
 * [QGIS UC 2026 Laax 🇬🇧](https://docs.3liz.org/presentations/2026-10-06-lizmap-next-steps-qgis-uc.html)
   | [PDF](https://docs.3liz.org/presentations/pdf/2026-10-06-lizmap-next-steps-qgis-uc.pdf)
 * [Rencontre des utilisateurs et futurs utilisateurs de Lizmap de La Réunion 🇫🇷](https://docs.3liz.org/presentations/2025-12-04_La_Réunion_Lizmap_nouveautés_bonnes_pratiques.html)
